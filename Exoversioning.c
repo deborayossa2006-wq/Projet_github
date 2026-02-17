@@ -22,7 +22,8 @@
                 }
         }
         moyenne = (float)somme/cpt;
-
+        printf ("\n La moyenne est de : %.1f \n",moyenne);
+        printf("le nombre de nombre impair est: %d ",cpt2);
 
     return 0;
     }
